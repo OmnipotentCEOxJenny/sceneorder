@@ -4,6 +4,12 @@ Scene Order helps your AI assistant plan a video edit before you open your editi
 
 ![Scene Order logo](assets/logo.png)
 
+## Demo
+
+![Scene Order local terminal demo](demos/sceneorder.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. Every command in it was really run in this repo on a Linux computer.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-22: v1.0.0 built and pushed to GitHub. Local tests: manifest valid JSON and valid against Cursor's plugin schema, skill and rule front matter valid (`tests/check_frontmatter.py`), and `tests/test_sceneorder.py` confirms the timecode math round-trips, the example cut list totals exactly 30 seconds at 24 fps, and invalid rows are reported.
